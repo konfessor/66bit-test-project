@@ -1,0 +1,124 @@
+.main-profile {
+    position: relative;
+    padding: 0;
+}
+
+.main-path {
+    position: relative;
+    width: auto;
+    height: 77px;
+    display: flex;
+    padding: 28px  180px 28px 180px;
+    margin: 0;
+    gap: 16px;
+}
+
+.profile-content-container{
+    padding-left: 180px;
+    padding-right: 180px;
+}
+
+.main-path h4 {
+    font-weight: 500;
+    color: #B0B0B0;
+}
+
+.profile-header {
+    position: relative;
+    display: grid;
+    grid-template-columns: 163px 1fr;
+    gap: 42px;
+}
+
+.profile-photo-container {
+    width: 163px;
+    height: 163px;
+    border-radius: 100%;
+}
+
+.profile-header-data {
+    padding: 0;
+    padding-top: 5px;
+    padding-bottom: 4px;
+    margin: 0;
+}
+
+.profile-name-and-profession {
+    padding: 0;
+    margin: 0;
+}
+
+.profile-name {
+    margin: 0;
+    padding: 0;
+}
+
+.profile-profession {
+    margin-top: 16px;
+}
+
+.profile-competencies {
+    position: relative;
+    display: flex;
+    margin-top: 24px;
+    gap: 16px;
+    height: 39px;
+}
+
+.profile-competency {
+    padding: 10px;
+    margin: 0;
+    gap: 10px;
+    border-radius: 5px;
+    background-color: #F2F2F2;
+    height: 19px;
+}
+
+.profile-competency h5 {
+    margin: 0;
+}
+
+.profile-line {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.profile-data {
+    padding: 0;
+    margin: 0;
+    width: 478px;
+    height: 202px;
+}
+
+.profile-data-title h2 {
+    margin: 0;
+}
+
+.profile-data-body {
+    margin-top: 32px;
+    display: grid;
+    gap: 24px;
+}
+
+.profile-data-body div {
+    display: grid;
+    grid-template-columns: 1fr 186px;
+}
+
+.profile-data-body h3 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.profile-data-body h4 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+
+.profile-phone-container {
+    display: flex;
+
+}

@@ -1,0 +1,267 @@
+.main-emplyees-list {
+    position: relative;
+    width: auto;
+    height: auto;
+}
+
+.main-path {
+    position: relative;
+    width: auto;
+    display: flex;
+    padding: 28px  180px 28px 180px;
+    margin: 0;
+    gap: 16px;
+}
+
+.main-path h4 {
+    font-weight: 500;
+    color: #B0B0B0;
+    margin: 0;
+    padding: 0;
+}
+
+.arrow-right{
+    height: 16px;
+    margin-top: 2.5px;
+}
+
+.employees-list-header {
+    position: relative;
+    width: auto;
+    height: 217px;
+    padding: 0;
+}
+
+.filters-and-search {
+    position: relative;
+    justify-content: space-between;
+    padding-left: 180px;
+    padding-right: 180px;
+}
+
+.filters {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 47px;
+}
+
+.filters-choise {
+    position: relative;
+    display: flex;
+    gap: 32px;
+    height: 23px;
+    justify-content: space-between;
+}
+
+.filter-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.arrow-down-button {
+    border: 0px;
+    background-color: white;
+} 
+
+.search {
+    
+}
+
+.search-form:focus{
+    border: 0;
+}
+
+.search-input {
+    position: relative;
+    padding: 10px;
+    margin-top: 28px;
+    height: 43px;
+    width: 100%;
+    gap: 10px;
+    border: solid;
+    border-width: 0.5px;
+    border-color: #B0B0B0;
+    border-radius: 5px;
+    align-items: center;
+    outline: none;
+    z-index: 0;
+    color: black;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.search-input:focus{
+    border-color: #0080ff; 
+}
+.search-input:focus::placeholder{
+    border-color: #0080ff; 
+    color: white;
+}
+
+
+.search-input::placeholder {
+    font-weight: 400;
+    font-size: 20px;
+    color: #B0B0B0;
+    
+}
+
+
+.employees-list-header-bottom {
+    position: relative;
+    height: 45px;
+    padding-top: 13px;
+    padding-bottom: 13px;
+    background-color: #F2F2F2;
+    margin-top: 28px;
+}
+
+.chosen-filters-and-search-button {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 180px;
+    padding-right: 180px;
+    height: 45px;
+}
+
+.chosen-filters-container {
+    position: relative;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    height: 39px;
+}
+
+.chosen-filters-container h3 {
+    font-weight: 500;
+}
+
+.chosen-filters {
+    position: relative;
+    display: flex;
+    gap: 24px;
+    height: 39px;
+}
+
+.chosen-filter {
+    position: relative;
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    align-items: center;
+    background-color: white;
+    height: 19px;
+}
+
+.cancel-button {
+    border: 0px;
+    background-color: white;
+}
+
+.search-button {
+    position: relative;
+    background-color: #155DA4;
+    padding: 12px 48px 12px 48px;
+    border-radius: 8px;
+    height: 45px;
+}
+
+.search-button h5 {
+    margin: 0;
+    color: white;
+    line-height: 20.8px;
+    font-weight: 600;
+}
+
+.employees-list-content {
+    position: relative;
+    margin:0;
+    padding: 0;
+}
+
+.employees-table-header {
+    position: relative;
+    margin-left: 180px;
+    margin-right: 180px;
+    font-weight: 500;
+    color: #B0B0B0;
+    display: grid;
+    grid-template-columns: 46% 1fr;
+}
+
+.employees-table-header-second{
+    position: relative;
+    display: grid;
+    grid-template-columns: 48% 1fr;
+}
+
+.employees-table-header-third{
+    position: relative;
+    display: grid;
+    grid-template-columns: 65% 1fr;
+}
+
+.employees-list {
+    margin: 0;
+    padding: 0;
+}
+
+.employee-element-container{
+    margin: 0;
+    padding: 0;
+}
+
+.employee-element-link {
+    text-decoration: none;
+    color: inherit;
+    margin: 0;
+    padding: 0;
+}
+
+.employee-element {
+    position: relative;
+    display: grid;
+    grid-template-columns: 46% 1fr;
+    margin: 0;
+    margin-left: 168px;
+    margin-right: 168px;
+    padding: 28px 12px 28px 12px;
+    height: 23px;
+    align-items: top;
+}
+
+.employee-element:hover {
+    background-color: #F2F2F2;
+}
+
+.employee-data {
+    position: relative;
+    display: grid;
+    grid-template-columns: 48% 1fr;
+    margin: 0;
+    padding: 0;
+}
+
+.employee-data-second{
+    position: relative;
+    display: grid;
+    grid-template-columns: 65% 1fr;
+}
+
+.employee-element h3{
+        margin: 0;
+        padding: 0;
+}
+
+.line {
+    margin: 0;
+    margin-left: 180px;
+    margin-right: 180px;
+    padding: 0;
+}

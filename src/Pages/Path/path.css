@@ -1,0 +1,14 @@
+.main-path {
+    position: relative;
+    width: auto;
+    height: 77px;
+    display: flex;
+    padding: 28px  180px 28px 180px;
+    margin: 0;
+    gap: 16px;
+}
+
+.main-path h4 {
+    font-weight: 500;
+    color: #B0B0B0;
+}
